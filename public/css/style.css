@@ -1,0 +1,12 @@
+.banner {
+    background: url("https://web-sekolah-tawny.vercel.app/_nuxt/brsma.C4Xe_xko.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-bottom: 20%;
+    padding-top: 20%;
+}
+
+.sambutan {
+    padding: 15px;
+}
+
